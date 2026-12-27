@@ -1,0 +1,1 @@
+{"llama_cpp_version":"ggml-0.19.0","llama_cpp_commit":"master-snapshot-20261227","compile_flags":"-O3 -DNDEBUG GGML_CPU=ON GGML_METAL=OFF GGML_VULKAN=OFF ANDROID_ABI=arm64-v8a android-26","backend_default":"cpu","precision":"Q4_K_M weights / F32 compute","android":true}

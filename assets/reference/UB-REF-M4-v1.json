@@ -1,0 +1,220 @@
+{
+  "id": "UB-REF-M4-v1",
+  "status": "frozen",
+  "protocol_id": "UBP-1.0",
+  "score_schema_id": "UBS-1.0",
+  "device": {
+    "cpu_arch": "aarch64",
+    "cpu_cores_efficiency": 6,
+    "cpu_cores_performance": 4,
+    "cpu_cores_total": 10,
+    "cpu_model": "Apple M4",
+    "detected_at": "2026-12-27T06:13:20Z",
+    "gpu_cores": "10",
+    "gpu_model": "Apple M4",
+    "os": "macos",
+    "os_version": "27.3",
+    "process_arch": "aarch64",
+    "ram_bytes": 17179869184,
+    "storage_model": "APPLE SSD AP0512Z",
+    "translated": false,
+    "virtualization": "physical"
+  },
+  "acquired_at": "2026-12-27T06:15:08Z",
+  "source_run": "reports/ubp1_reference_acquire.json",
+  "source_run_sha256": "e1c59b27386bc3edabb2434d03d904aa01b3d1321fa2cd21a993db9c1296fc6c",
+  "tests": {
+    "cpu.single_int": {
+      "value": 715.449933121618,
+      "unit": "Miter/s",
+      "lower_better": false,
+      "n": 5,
+      "mean": 714.2827139559683,
+      "std": 2.0786896236043475,
+      "min": 710.4760454901434,
+      "max": 715.9445709592519
+    },
+    "cpu.multi_int": {
+      "value": 4705.9879147093025,
+      "unit": "Miter/s",
+      "lower_better": false,
+      "n": 5,
+      "mean": 4626.290101761205,
+      "std": 104.55781323348788,
+      "min": 4464.08555449206,
+      "max": 4714.858201182875
+    },
+    "cpu.single_fp32": {
+      "value": 10.88782562466773,
+      "unit": "GFLOPS",
+      "lower_better": false,
+      "n": 5,
+      "mean": 10.894666800862831,
+      "std": 0.019706563845026937,
+      "min": 10.875900295396464,
+      "max": 10.932871117432992
+    },
+    "cpu.multi_fp32": {
+      "value": 64.20921319592358,
+      "unit": "GFLOPS",
+      "lower_better": false,
+      "n": 5,
+      "mean": 63.972964780597934,
+      "std": 1.8416833104756511,
+      "min": 60.51994337896394,
+      "max": 65.76183791287924
+    },
+    "cpu.matrix": {
+      "value": 31.58257770858661,
+      "unit": "GFLOPS",
+      "lower_better": false,
+      "n": 5,
+      "mean": 31.545958654521797,
+      "std": 0.07179684174774509,
+      "min": 31.40755420527532,
+      "max": 31.60806652831133
+    },
+    "cpu.compression": {
+      "value": 42.716864979647966,
+      "unit": "MB/s",
+      "lower_better": false,
+      "n": 5,
+      "mean": 42.66698466509057,
+      "std": 0.1765493346041624,
+      "min": 42.37965641016573,
+      "max": 42.84588309279601
+    },
+    "memory.seq_read": {
+      "value": 67.75050025474206,
+      "unit": "GB/s",
+      "lower_better": false,
+      "n": 5,
+      "mean": 67.4526677573323,
+      "std": 0.7584099980481245,
+      "min": 65.98944816893962,
+      "max": 68.07503895611794
+    },
+    "memory.seq_write": {
+      "value": 73.0175837881029,
+      "unit": "GB/s",
+      "lower_better": false,
+      "n": 5,
+      "mean": 72.98630432849133,
+      "std": 0.21811145263628157,
+      "min": 72.7171762156305,
+      "max": 73.22797681238491
+    },
+    "memory.copy": {
+      "value": 42.92295969789947,
+      "unit": "GB/s",
+      "lower_better": false,
+      "n": 5,
+      "mean": 42.95670671663264,
+      "std": 0.17550997799390874,
+      "min": 42.778580118293995,
+      "max": 43.28702083372304
+    },
+    "memory.bandwidth": {
+      "value": 74.57691533213794,
+      "unit": "GB/s",
+      "lower_better": false,
+      "n": 5,
+      "mean": 74.26107420661826,
+      "std": 0.6452725863844252,
+      "min": 73.14632872459701,
+      "max": 74.96558023115712
+    },
+    "memory.latency_ram": {
+      "value": 97.2724795,
+      "unit": "ns",
+      "lower_better": true,
+      "n": 5,
+      "mean": 97.2851542,
+      "std": 0.2526003808654298,
+      "min": 96.9282915,
+      "max": 97.70075
+    },
+    "storage.seq_read": {
+      "value": 2391.9408016174084,
+      "unit": "MB/s",
+      "lower_better": false,
+      "n": 3,
+      "mean": 2386.8912186969324,
+      "std": 29.63041690664437,
+      "min": 2348.3411764625603,
+      "max": 2420.391678010829
+    },
+    "storage.seq_write": {
+      "value": 1955.1841254658025,
+      "unit": "MB/s",
+      "lower_better": false,
+      "n": 3,
+      "mean": 1940.127496378543,
+      "std": 255.14480955016649,
+      "min": 1620.3840569594795,
+      "max": 2244.814306710347
+    },
+    "storage.rand_read_iops": {
+      "value": 13678.128771607928,
+      "unit": "IOPS",
+      "lower_better": false,
+      "n": 3,
+      "mean": 14244.84458581026,
+      "std": 1017.1938153498716,
+      "min": 13383.148006684334,
+      "max": 15673.256979138514
+    },
+    "storage.rand_write_iops": {
+      "value": 9177.309582432234,
+      "unit": "IOPS",
+      "lower_better": false,
+      "n": 3,
+      "mean": 9198.89791225918,
+      "std": 587.9879764056946,
+      "min": 8489.799551438457,
+      "max": 9929.584602906843
+    },
+    "ai.ttft": {
+      "value": 5.411375,
+      "unit": "ms",
+      "lower_better": true,
+      "n": 5,
+      "mean": 5.5189332,
+      "std": 0.24521300586094547,
+      "min": 5.307375,
+      "max": 5.969458
+    },
+    "ai.prefill": {
+      "value": 13715.057894624406,
+      "unit": "tok/s",
+      "lower_better": false,
+      "n": 15,
+      "mean": 13536.007931926402,
+      "std": 1046.8137834493696,
+      "min": 12028.27015682383,
+      "max": 14775.3033988471
+    },
+    "ai.decode": {
+      "value": 2090.269730216457,
+      "unit": "tok/s",
+      "lower_better": false,
+      "n": 5,
+      "mean": 2083.9311740332496,
+      "std": 36.13730967932038,
+      "min": 2017.8548375885048,
+      "max": 2127.450179765352
+    },
+    "ai.multiturn": {
+      "value": 1922.759146874972,
+      "unit": "tok/s",
+      "lower_better": false,
+      "n": 5,
+      "mean": 1912.8999212327674,
+      "std": 22.623080832797246,
+      "min": 1868.9253740635272,
+      "max": 1930.2806153423185
+    }
+  },
+  "stability_ref_cv": 0.03170425156374707,
+  "note": "参考值=参考设备有效测量中位数（全精度）。发布后冻结，不得修改。"
+}

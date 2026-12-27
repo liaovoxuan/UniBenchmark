@@ -1,0 +1,35 @@
+name: UniBenchmark
+options:
+  bundleIdPrefix: com.localai
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_OBJC_BRIDGING_HEADER: UniBenchmark/BridgingHeader.h
+    HEADER_SEARCH_PATHS:
+      - $(SRCROOT)/../../core/include
+    LIBRARY_SEARCH_PATHS:
+      - $(SRCROOT)/lib
+    OTHER_LDFLAGS:
+      - -lub_core
+      - -lc++
+      - -lsqlite3
+targets:
+  UniBenchmark:
+    type: application
+    platform: iOS
+    sources:
+      - UniBenchmark
+    info:
+      path: UniBenchmark/Info.plist
+      properties:
+        CFBundleDisplayName: UniBenchmark
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        PRODUCT_BUNDLE_IDENTIFIER: com.localai.unibenchmark
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ENABLE_USER_SCRIPT_SANDBOXING: NO

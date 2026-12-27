@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=UniBenchmark
+Comment=Cross-platform performance benchmark
+Exec=ub_linux
+Icon=com.localai.unibenchmark
+Terminal=false
+Categories=System;Utility;

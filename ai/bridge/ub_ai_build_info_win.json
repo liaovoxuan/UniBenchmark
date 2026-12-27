@@ -1,0 +1,18 @@
+{
+  "engine": "llama.cpp",
+  "source_dir": "<LLAMA_SOURCE>",
+  "commit": "unknown (source snapshot, no .git)",
+  "source_tree_sha256": "41f922ebea0acb4208f0a0aa10948c68526da8c6662c1dd01b4aaf05db5c8a2c",
+  "ggml_version": "0.19.0",
+  "cmake_args": "-S <LLAMA_SOURCE> -B <PROJECT_ROOT>/ai/build-windows -DCMAKE_TOOLCHAIN_FILE=<PROJECT_ROOT>/ai/build-windows/mingw-toolchain.cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DGGML_NATIVE=OFF -DGGML_METAL=OFF -DGGML_BLAS=OFF -DGGML_ACCELERATE=OFF -DGGML_OPENMP=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF -DLLAMA_BUILD_TOOLS=OFF -DLLAMA_BUILD_COMMON=OFF -DLLAMA_CURL=OFF ",
+  "compiler": "x86_64-w64-mingw32-g++ (GCC) 16.2.0",
+  "backends": [
+    "cpu(mingw, portable x86-64)"
+  ],
+  "target": "x86_64-pc-windows-gnu",
+  "built_at": "2026-12-27T06:46:50Z",
+  "portability_patches": [
+    "ggml-cpu.c: SetThreadInformation dynamic resolution (Win10 1809+/Wine compat), skip if absent"
+  ],
+  "source_tree_sha256_note": "post-patch"
+}

@@ -1,0 +1,8 @@
+{
+  "reference_profile_id": "UB-REF-M4-v1",
+  "file": "UB-REF-M4-v1.json",
+  "sha256": "d84f44604628e5081353c983715c9d97773a04b257986916b80752609662eda8",
+  "frozen_at": "2026-12-27T06:15:49Z",
+  "acquisition_source": "reports/ubp1_reference_acquire.json",
+  "acquisition_sha256": "e1c59b27386bc3edabb2434d03d904aa01b3d1321fa2cd21a993db9c1296fc6c"
+}

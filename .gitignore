@@ -1,0 +1,38 @@
+core/target/
+app/macos/.build/
+app/macos/*.app
+ai/build/
+ai/build-android/
+ai/build-windows/
+ai/bridge/*.a
+ai/bridge/*.o
+ai/bridge/ub_ai_build_info.json
+assets/models/*.gguf
+.DS_Store
+*.db-wal
+*.db-shm
+
+# Android 生成物与大二进制
+app/android/.gradle/
+app/android/build/
+app/android/app/build/
+app/android/local.properties
+app/android/app/src/main/jniLibs/
+app/android/app/src/main/assets/*.gguf
+*.apk
+
+# iOS 生成物
+app/ios/lib/
+app/ios/build/
+app/ios/UniBenchmark.xcodeproj/
+app/ios/UniBenchmark/Info.plist
+
+# HarmonyOS 生成物与大二进制
+app/harmonyos/entry/libs/
+app/harmonyos/entry/src/main/cpp/include/
+app/harmonyos/entry/src/main/resources/rawfile/
+app/harmonyos/.hvigor/
+app/harmonyos/build/
+app/harmonyos/entry/build/
+app/harmonyos/entry/.cxx/
+*.hap

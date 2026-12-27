@@ -1,0 +1,22 @@
+--- a/ggml/src/ggml-cpu/ggml-cpu.c
++++ b/ggml/src/ggml-cpu/ggml-cpu.c
+@@ UniBenchmark portability patch (Win10 1809+ / Wine compat) @@
+-        if (!SetThreadInformation(GetCurrentThread(), ThreadPowerThrottling, &t, sizeof(t))) {
+-            GGML_LOG_DEBUG("failed to disable thread power throttling %d : (%d)\n", prio, (int) GetLastError());
+-            return false;
+-        }
++        /* Resolve dynamically; skip gracefully when API absent (older Windows / Wine). */
++        {
++            typedef BOOL (WINAPI *ub_set_thread_info_t)(HANDLE, THREAD_INFORMATION_CLASS, PVOID, DWORD);
++            static ub_set_thread_info_t ub_pSetThreadInformation = NULL;
++            static int ub_resolved = 0;
++            if (!ub_resolved) {
++                HMODULE ub_k32 = GetModuleHandleA("kernel32.dll");
++                ub_pSetThreadInformation = (ub_set_thread_info_t)(void *)GetProcAddress(ub_k32, "SetThreadInformation");
++                ub_resolved = 1;
++            }
++            if (ub_pSetThreadInformation &&
++                !ub_pSetThreadInformation(GetCurrentThread(), ThreadPowerThrottling, &t, sizeof(t))) {
++                GGML_LOG_DEBUG("failed to disable thread power throttling %d : (%d)\n", prio, (int) GetLastError());
++            }
++        }

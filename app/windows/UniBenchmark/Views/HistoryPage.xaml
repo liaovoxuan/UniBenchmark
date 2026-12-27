@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page x:Class="UniBenchmark.Views.HistoryPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <StackPanel Spacing="8" MaxWidth="860" HorizontalAlignment="Left">
+        <TextBlock Text="历史记录" FontSize="24" FontWeight="Bold" />
+        <TextBlock Text="SQLite 离线存储；点击记录查看完整结果。协议标签区分 Legacy 与 UBP-1.0。" Opacity="0.7" />
+        <Button Content="刷新" Click="Refresh_Click" />
+        <ListView x:Name="HistoryList" SelectionMode="Single" SelectionChanged="History_Selected">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Grid ColumnSpacing="12" Padding="0,6">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="70" />
+                            <ColumnDefinition Width="200" />
+                            <ColumnDefinition Width="110" />
+                            <ColumnDefinition Width="90" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="{Binding Id}" FontWeight="Bold" />
+                        <TextBlock Grid.Column="1" Text="{Binding Time}" Opacity="0.7" />
+                        <TextBlock Grid.Column="2" Text="{Binding Protocol}" FontSize="12" />
+                        <TextBlock Grid.Column="3" Text="{Binding Status}" FontSize="12" />
+                        <TextBlock Grid.Column="4" Text="{Binding Score}" FontWeight="Bold" HorizontalAlignment="Right" />
+                    </Grid>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </StackPanel>
+</Page>

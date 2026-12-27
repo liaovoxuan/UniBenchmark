@@ -1,0 +1,29 @@
+[package]
+name = "ub_core"
+version = "0.1.0"
+edition = "2021"
+description = "Universal Benchmark Core — cross-platform benchmark engine"
+license-file = "../LICENSE"
+
+[lib]
+name = "ub_core"
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+sha2 = "0.10"
+libc = "0.2"
+flate2 = "1"
+
+[features]
+default = []
+ai = []          # 启用 AI Benchmark（需链接 llama.cpp 桥接静态库，见 ai/scripts）
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+panic = "unwind" # FFI 边界用 catch_unwind 捕获
+
+[workspace]

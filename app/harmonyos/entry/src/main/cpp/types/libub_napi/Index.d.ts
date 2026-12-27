@@ -1,0 +1,10 @@
+export const create: (db: string) => number;
+export const destroy: (h: number) => void;
+export const start: (h: number, req: string) => number;
+export const cancel: (h: number, id: number) => number;
+export const progress: (h: number, id: number) => string | null;
+export const result: (h: number, id: number) => string | null;
+export const device: (h: number) => string | null;
+export const history: (h: number, limit: number) => string | null;
+export const abiVersion: () => number;
+export const coreVersion: () => string;

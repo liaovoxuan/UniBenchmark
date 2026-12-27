@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page x:Class="UniBenchmark.Views.HomePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <StackPanel Spacing="12" MaxWidth="720" HorizontalAlignment="Left">
+        <TextBlock Text="UniBenchmark" FontSize="32" FontWeight="Bold" />
+        <TextBlock Text="统一基准协议 UBP-1.0 · 评分体系 UBS-1.0 · 参考设备 Apple M4" Opacity="0.7" />
+        <TextBlock Text="跨平台原生综合性能测试：CPU / 内存 / 存储 / AI（LocalAI 统一模型 + llama.cpp）。所有成绩来自真实计算，原始数据完整保留，计分公式公开。" TextWrapping="Wrap" />
+        <StackPanel Orientation="Horizontal" Spacing="8">
+            <Button Content="开始跑分" Click="GoRun_Click" Style="{StaticResource AccentButtonStyle}" />
+            <Button Content="查看设备" Click="GoDevice_Click" />
+        </StackPanel>
+        <TextBlock x:Name="VersionText" Opacity="0.5" FontSize="12" />
+    </StackPanel>
+</Page>

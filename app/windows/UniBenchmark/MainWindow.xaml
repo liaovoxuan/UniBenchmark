@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="UniBenchmark.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="UniBenchmark">
+    <Grid>
+        <NavigationView x:Name="NavView" PaneDisplayMode="Left"
+                        IsSettingsVisible="False" SelectionChanged="NavView_SelectionChanged">
+            <NavigationView.MenuItems>
+                <NavigationViewItem Content="首页" Tag="Home" />
+                <NavigationViewItem Content="设备信息" Tag="Device" />
+                <NavigationViewItem Content="跑分" Tag="Run" />
+                <NavigationViewItem Content="结果" Tag="Results" />
+                <NavigationViewItem Content="历史" Tag="History" />
+                <NavigationViewItem Content="AI 详情" Tag="AiDetail" />
+                <NavigationViewItem Content="设置" Tag="Settings" />
+            </NavigationView.MenuItems>
+            <Frame x:Name="ContentFrame" Padding="16" />
+        </NavigationView>
+    </Grid>
+</Window>

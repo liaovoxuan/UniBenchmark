@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <RootNamespace>UniBenchmark</RootNamespace>
+    <ApplicationIcon>Assets\UniBenchmark.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Platforms>x64;ARM64</Platforms>
+    <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+    <UseWinUI>true</UseWinUI>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <WindowsPackageType>None</WindowsPackageType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.6.250205002" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.26100.1742" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="Assets\UniBenchmark.ico" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Rust 核心 DLL 与模型随构建复制（先运行 build_windows.ps1 生成） -->
+    <None Include="..\..\..\core\target\x86_64-pc-windows-gnu\release\ub_core.dll" Condition="'$(Platform)'=='x64' And Exists('..\..\..\core\target\x86_64-pc-windows-gnu\release\ub_core.dll')">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>ub_core.dll</Link>
+    </None>
+    <None Include="..\..\..\assets\models\localai-pro-birthday-q4_k_m.gguf">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Assets\localai-pro-birthday-q4_k_m.gguf</Link>
+    </None>
+  </ItemGroup>
+</Project>

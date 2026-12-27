@@ -1,0 +1,5 @@
+module CUBCore {
+    header "ub_core.h"
+    link "ub_core"
+    export *
+}

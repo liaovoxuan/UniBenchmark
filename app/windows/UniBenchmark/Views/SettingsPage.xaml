@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page x:Class="UniBenchmark.Views.SettingsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <StackPanel Spacing="12" MaxWidth="720" HorizontalAlignment="Left">
+        <TextBlock Text="设置" FontSize="24" FontWeight="Bold" />
+        <StackPanel Spacing="4">
+            <TextBlock Text="AI 模型文件（统一 LocalAI 模型，SHA-256 强校验）" />
+            <TextBlock x:Name="ModelPathText" Opacity="0.7" TextWrapping="Wrap" />
+            <Button Content="选择模型…" Click="PickModel_Click" />
+        </StackPanel>
+        <StackPanel Spacing="4">
+            <TextBlock Text="历史数据库" />
+            <TextBlock x:Name="DbPathText" Opacity="0.7" TextWrapping="Wrap" />
+        </StackPanel>
+        <TextBlock Text="排行榜预留：所有平台生成统一 JSON 报告（UBP-1.0 Schema）。未来接入 UniBenchmark Leaderboard 时需用户主动授权提交；客户端不直接修改服务器数据。"
+                   Opacity="0.6" TextWrapping="Wrap" FontSize="12" />
+        <TextBlock x:Name="AboutText" Opacity="0.5" FontSize="12" />
+    </StackPanel>
+</Page>
