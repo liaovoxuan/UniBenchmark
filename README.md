@@ -1,5 +1,14 @@
 # UniBenchmark 0.2（UBP-1.0）
 
+> [!IMPORTANT]
+> ⚠️ Development Build — Signing Configuration Required
+>
+> UniBenchmark is currently under active development. Some platform builds require users to configure their own development signing certificates, provisioning profiles, or debug signing settings before installation.
+>
+> 目前为开发测试版本。部分平台在安装或运行前，需要用户自行配置开发签名、证书或调试签名设置。
+>
+> Pre-signed release packages are not yet provided for all platforms.
+
 <img src="assets/branding/unibenchmark.png" width="128" alt="UniBenchmark logo">
 
 面向多操作系统、多硬件架构的综合性能测试软件。**统一测试算法与计分规则，各平台原生 UI，成绩跨平台可比。**
